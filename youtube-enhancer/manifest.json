@@ -1,12 +1,12 @@
 {
   "manifest_version": 2,
   "name": "MisterTube",
-  "version": "1.0.2",
-  "description": "Browser extension that improves your YouTube experience — Manifest V2, Firefox ≥ 57.",
+  "version": "1.1.0",
+  "description": "Switch off the parts of YouTube you did not come for: Shorts, comments, suggestions and designed thumbnails.",
   "browser_specific_settings": {
     "gecko": {
       "id": "{86726a2e-5aa4-432d-a6ab-2b628dfcbe29}",
-      "strict_min_version": "57.0"
+      "strict_min_version": "121.0"
     }
   },
   "permissions": [
